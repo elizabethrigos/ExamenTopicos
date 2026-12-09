@@ -1,0 +1,6 @@
+<resources>
+    <style name="Theme.Sentir" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/sentir_fondo</item>
+        <item name="android:statusBarColor">@color/sentir_azul</item>
+    </style>
+</resources>

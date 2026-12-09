@@ -1,0 +1,3 @@
+-keepattributes *Annotation*, InnerClasses, Signature
+-keep,includedescriptorclasses class co.sentir.app.data.model.**$$serializer { *; }
+-keepclassmembers class co.sentir.app.data.model.** { *** Companion; }
